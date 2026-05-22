@@ -1,0 +1,296 @@
+/* Nav */
+.underline-nav-wrapper {
+  background: #1A1836;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 0 16px;
+}
+
+/* Profile layout */
+.profile-page-wrapper {
+  display: flex;
+  gap: 20px;
+  padding: 28px 24px;
+  align-items: flex-start;
+  background: #12112A;
+  min-height: calc(100vh - 60px);
+}
+
+.user-profile-section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 160px;
+}
+
+.profile-image {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7c6fcd 0%, #a78bfa 100%);
+}
+
+.name h3 {
+  font-size: 17px;
+  font-weight: 600;
+  color: #e8e6f0;
+  margin: 0;
+}
+
+.follow-btn {
+  width: 100%;
+  background: rgba(124, 111, 205, 0.15);
+  border: 1px solid rgba(124, 111, 205, 0.5);
+  color: #c4baf5;
+  border-radius: 8px;
+  padding: 7px 18px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.18s, border-color 0.18s;
+}
+.follow-btn:hover {
+  background: rgba(124, 111, 205, 0.28);
+  border-color: rgba(124, 111, 205, 0.75);
+}
+
+.follower {
+  display: flex;
+  gap: 14px;
+  font-size: 12.5px;
+  color: rgba(200,196,230,0.65);
+}
+.follower p { margin: 0; }
+
+.heat-map-section {
+  flex: 1;
+  background: #1e1c3a;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 18px 20px 16px;
+  position: relative;
+}
+
+/* Logout button */
+#logout {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: rgba(200,196,230,0.7);
+  border-radius: 8px;
+  padding: 7px 16px;
+  font-size: 12.5px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.18s, color 0.18s;
+}
+#logout:hover {
+  background: rgba(255,255,255,0.09);
+  color: #e8e6f0;
+}
+
+/* Add this to your global CSS file (index.css or App.css) */
+.UnderlineNav a,
+.UnderlineNav button,
+[data-component="underlineNav-body"] a,
+[data-component="underlineNav-body"] button {
+  color: #e6edf3 !important;
+}
+
+[aria-current="page"] {
+  color: white !important;
+  border-bottom-color: #7c6fcd !important;
+}
+
+/* Remove the orange/red default underline */
+.UnderlineNav [aria-current="page"]::after,
+.UnderlineNav li [aria-current]::after {
+  background-color: #7c6fcd !important;
+}
+
+/* Repositories section */
+.repositories-section {
+  flex: 1;
+  background: #1e1c3a;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  padding: 24px;
+  margin-top: 20px;
+}
+
+.repos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.repos-header h2 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #e8e6f0;
+  margin: 0;
+}
+
+.create-repo-btn {
+  background: rgba(124, 111, 205, 0.15);
+  border: 1px solid rgba(124, 111, 205, 0.5);
+  color: #c4baf5;
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: background 0.18s, border-color 0.18s;
+}
+
+.create-repo-btn:hover {
+  background: rgba(124, 111, 205, 0.28);
+  border-color: rgba(124, 111, 205, 0.75);
+}
+
+.repos-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.repo-item {
+  padding: 16px;
+  background: rgba(255, 255, 255, 0.02);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 8px;
+  transition: background 0.18s, border-color 0.18s;
+}
+
+.repo-item:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: rgba(124, 111, 205, 0.4);
+}
+
+.repo-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.repo-item-name {
+  font-size: 15px;
+  font-weight: 600;
+  color: #e8e6f0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.visibility-badge {
+  font-size: 11px;
+  padding: 4px 8px;
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.visibility-badge.public {
+  background: rgba(88, 166, 255, 0.15);
+  color: #58a6ff;
+}
+
+.visibility-badge.private {
+  background: rgba(248, 113, 113, 0.15);
+  color: #f87171;
+}
+
+.repo-item-desc {
+  font-size: 13px;
+  color: rgba(200, 196, 230, 0.7);
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+.repo-item-meta {
+  font-size: 12px;
+  color: rgba(200, 196, 230, 0.5);
+}
+
+.repo-actions {
+  display: inline-flex;
+  gap: 8px;
+  margin-left: 12px;
+}
+
+.btn-action {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #c4baf5;
+  padding: 6px 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.btn-action:hover { opacity: 0.95; }
+
+.btn-star { border-color: rgba(88,166,255,0.18); }
+.btn-delete { border-color: rgba(248,113,113,0.12); }
+
+.empty-repos {
+  text-align: center;
+  padding: 40px 20px;
+  color: rgba(200, 196, 230, 0.7);
+}
+
+.empty-repos i {
+  font-size: 40px;
+  display: block;
+  margin-bottom: 12px;
+  opacity: 0.5;
+}
+
+.empty-repos p {
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+.create-repo-link {
+  background: rgba(124, 111, 205, 0.2);
+  border: 1px solid rgba(124, 111, 205, 0.5);
+  color: #c4baf5;
+  border-radius: 8px;
+  padding: 10px 20px;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.18s, border-color 0.18s;
+}
+
+.create-repo-link:hover {
+  background: rgba(124, 111, 205, 0.3);
+  border-color: rgba(124, 111, 205, 0.75);
+}
+
+.loading-text {
+  color: rgba(200, 196, 230, 0.6);
+  font-size: 14px;
+  text-align: center;
+  padding: 20px;
+}
+
+@media (max-width: 768px) {
+  .profile-page-wrapper {
+    flex-direction: column;
+  }
+
+  .repos-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .create-repo-btn {
+    width: 100%;
+  }
+}
+

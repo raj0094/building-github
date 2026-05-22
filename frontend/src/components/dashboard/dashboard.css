@@ -1,0 +1,223 @@
+/* ===== DASHBOARD ===== */
+.dash-root {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 56px - 60px); /* full screen minus navbar and footer */
+  width: 100%;
+  background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  padding: 1.5rem;
+  box-sizing: border-box;
+}
+
+.dash-grid {
+  display: grid;
+  grid-template-columns: 240px 1fr 220px;
+  gap: 1rem;
+  flex: 1; /* fills all remaining height */
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.dash-panel {
+  background: rgba(255, 255, 255, 0.05);
+  border: 0.5px solid rgba(255, 255, 255, 0.12);
+  border-radius: 16px;
+  padding: 1.25rem;
+  backdrop-filter: blur(12px);
+  min-height: 100%;
+}
+
+/* ===== PANEL TITLE ===== */
+.panel-title {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.45);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.panel-title i { font-size: 15px; color: #a78bfa; }
+
+/* ===== SUGGESTED REPO CARDS ===== */
+.repo-card {
+  background: rgba(255, 255, 255, 0.04);
+  border: 0.5px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.repo-card:hover {
+  background: rgba(124, 58, 237, 0.15);
+  border-color: rgba(124, 58, 237, 0.4);
+}
+
+.repo-name {
+  font-size: 13px;
+  font-weight: 500;
+  color: #e2d9f3;
+  margin-bottom: 3px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.repo-name i { font-size: 14px; color: #7c3aed; }
+
+.repo-desc {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.35);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ===== MAIN REPO LIST ===== */
+.main-title { font-size: 20px; font-weight: 500; color: #fff; margin-bottom: 1rem; }
+
+.search-wrap { position: relative; margin-bottom: 1rem; }
+
+.search-wrap i {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.search-wrap input {
+  width: 100%;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 0.5px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 0 14px 0 38px;
+  font-size: 13px;
+  color: #fff;
+  outline: none;
+}
+
+.search-wrap input::placeholder { color: rgba(255, 255, 255, 0.25); }
+
+.search-wrap input:focus {
+  border-color: #7c3aed;
+  background: rgba(124, 58, 237, 0.1);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.18);
+}
+
+.repo-row {
+  background: rgba(255, 255, 255, 0.04);
+  border: 0.5px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.repo-row:hover {
+  background: rgba(124, 58, 237, 0.12);
+  border-color: rgba(124, 58, 237, 0.35);
+}
+
+.repo-row-icon {
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #7c3aed, #c026d3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.repo-row-icon i { font-size: 16px; color: #fff; }
+.repo-row-name { font-size: 13px; font-weight: 500; color: #e2d9f3; }
+.repo-row-desc { font-size: 12px; color: rgba(255, 255, 255, 0.35); }
+
+.repo-row-badge {
+  margin-left: auto;
+  font-size: 11px;
+  background: rgba(124, 58, 237, 0.25);
+  color: #a78bfa;
+  border-radius: 20px;
+  padding: 3px 10px;
+  white-space: nowrap;
+}
+
+/* ===== EVENTS ===== */
+.event-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 0.5px solid rgba(255, 255, 255, 0.06);
+}
+
+.event-item:last-child { border-bottom: none; }
+
+.event-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7c3aed, #c026d3);
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.event-name { font-size: 13px; color: #e2d9f3; font-weight: 500; }
+.event-date { font-size: 11px; color: rgba(255, 255, 255, 0.35); margin-top: 2px; }
+
+/* ===== FOOTER ===== */
+.dash-footer {
+  background: rgba(255, 255, 255, 0.03);
+  border-top: 0.5px solid rgba(255, 255, 255, 0.08);
+  padding: 0 1.5rem;
+  height: 60px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 100%;
+  gap: 1rem;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.footer-links { display: flex; align-items: center; gap: 1.25rem; }
+
+.footer-links a {
+  font-size: 12px;
+  color: rgba(255, 255, 255, 0.35);
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.footer-links a:hover { color: #a78bfa; }
+.footer-copy { font-size: 12px; color: rgba(255, 255, 255, 0.25); }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .dash-grid { grid-template-columns: 1fr; }
+  .footer-inner { flex-direction: column; justify-content: center; gap: 6px; padding: 12px 0; height: auto; }
+  .dash-footer { height: auto; }
+}

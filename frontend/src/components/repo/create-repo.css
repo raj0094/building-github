@@ -1,0 +1,204 @@
+.create-repo-wrapper {
+  min-height: 90vh;
+  background-color: #0d1117;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.create-repo-card {
+  background-color: #161b22;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 40px;
+  max-width: 600px;
+  width: 100%;
+  color: #c9d1d9;
+}
+
+.create-repo-title {
+  font-size: 28px;
+  font-weight: 600;
+  color: #f0f6fc;
+  margin: 0 0 10px 0;
+}
+
+.create-repo-subtitle {
+  font-size: 14px;
+  color: #8b949e;
+  margin: 0 0 30px 0;
+  line-height: 1.5;
+}
+
+.error-message {
+  background-color: #da3633;
+  color: #f0f6fc;
+  padding: 12px 16px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.form-group {
+  margin-bottom: 24px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #f0f6fc;
+  margin-bottom: 8px;
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  padding: 10px 12px;
+  color: #f0f6fc;
+  font-size: 14px;
+  font-family: inherit;
+  transition: border-color 0.2s;
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: #58a6ff;
+  box-shadow: 0 0 0 3px rgba(88, 166, 255, 0.1);
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: #6e7681;
+}
+
+.form-hint {
+  font-size: 12px;
+  color: #8b949e;
+  margin-top: 6px;
+  margin-bottom: 0;
+}
+
+.visibility-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.radio-group {
+  display: flex;
+  align-items: flex-start;
+  padding: 12px;
+  background-color: #0d1117;
+  border: 1px solid #30363d;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.radio-group:hover {
+  background-color: #161b22;
+  border-color: #58a6ff;
+}
+
+.radio-group input[type="radio"] {
+  margin-top: 2px;
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.radio-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  width: 100%;
+}
+
+.radio-icon {
+  font-size: 20px;
+  margin-right: 12px;
+}
+
+.radio-text strong {
+  display: block;
+  color: #f0f6fc;
+  font-size: 14px;
+  margin-bottom: 4px;
+}
+
+.radio-text p {
+  color: #8b949e;
+  font-size: 12px;
+  margin: 0;
+  line-height: 1.4;
+}
+
+.form-actions {
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #30363d;
+}
+
+.btn {
+  padding: 10px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.2s;
+}
+
+.btn-cancel {
+  background-color: transparent;
+  border-color: #30363d;
+  color: #c9d1d9;
+}
+
+.btn-cancel:hover {
+  background-color: #0d1117;
+  border-color: #58a6ff;
+  color: #58a6ff;
+}
+
+.btn-primary {
+  background-color: #238636;
+  color: #ffffff;
+  border-color: #238636;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: #2ea043;
+  border-color: #2ea043;
+}
+
+.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+  .create-repo-card {
+    padding: 24px;
+  }
+
+  .create-repo-title {
+    font-size: 24px;
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .btn {
+    width: 100%;
+  }
+}

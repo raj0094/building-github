@@ -1,0 +1,151 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+
+
+.signup-wrapper {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%);
+  padding: 2rem;
+}
+
+.signup-card {
+  width: 100%;
+  max-width: 400px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 0.5px solid rgba(255, 255, 255, 0.12);
+  border-radius: 20px;
+  padding: 2.5rem 2rem;
+  backdrop-filter: blur(12px);
+}
+
+.signup-logo-ring {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #7c3aed, #c026d3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+.signup-logo-ring img { width: 28px; height: 28px; object-fit: contain; }
+
+.signup-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #fff;
+  margin-bottom: 4px;
+}
+
+.signup-subtitle {
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.45);
+  margin-bottom: 1.75rem;
+}
+
+.signup-field { margin-bottom: 1rem; }
+
+.signup-field label {
+  display: block;
+  font-size: 11px;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.signup-input-wrap { position: relative; display: flex; align-items: center; }
+
+.signup-icon {
+  position: absolute;
+  left: 12px;
+  font-size: 15px;
+  color: rgba(255, 255, 255, 0.3);
+  pointer-events: none;
+}
+
+.signup-input-wrap input {
+  width: 100%;
+  height: 44px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 0.5px solid rgba(255, 255, 255, 0.12);
+  border-radius: 10px;
+  padding: 0 14px 0 38px;
+  font-size: 14px;
+  color: #fff;
+  outline: none;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.signup-input-wrap input::placeholder { color: rgba(255, 255, 255, 0.2); }
+
+.signup-input-wrap input:focus {
+  border-color: #7c3aed;
+  background: rgba(124, 58, 237, 0.1);
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.18);
+}
+
+.signup-btn {
+  width: 100%;
+  height: 46px;
+  margin-top: 1.5rem;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #7c3aed 0%, #c026d3 100%);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.15s;
+  letter-spacing: 0.01em;
+}
+
+.signup-btn:hover:not(:disabled) { opacity: 0.88; }
+.signup-btn:active:not(:disabled) { transform: scale(0.98); }
+.signup-btn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.signup-footer {
+  text-align: center;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.35);
+  margin-top: 1.25rem;
+}
+
+.signup-footer a { color: #a78bfa; text-decoration: none; font-weight: 500; }
+.signup-footer a:hover { text-decoration: underline; }
+
+
+/* Add this to your global CSS file (index.css or App.css) */
+.UnderlineNav a,
+.UnderlineNav button,
+[data-component="underlineNav-body"] a,
+[data-component="underlineNav-body"] button {
+  color: #e6edf3 !important;
+}
+
+[aria-current="page"] {
+  color: white !important;
+  border-bottom-color: #7c6fcd !important;
+}
+
+/* Remove the orange/red default underline */
+.UnderlineNav [aria-current="page"]::after,
+.UnderlineNav li [aria-current]::after {
+  background-color: #7c6fcd !important;
+}

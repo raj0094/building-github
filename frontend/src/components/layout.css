@@ -1,0 +1,7 @@
+.layout-main {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 56px - 60px);
+  width: 100%;
+  box-sizing: border-box;
+}
