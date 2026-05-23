@@ -4,12 +4,12 @@ import {Navigate, useNavigate, useRoutes} from 'react-router-dom'
 
 //Pages list 
 
-import Dashboard from './Components/dashboard/Dashboard';
-import Login from './Components/auth/Login';
-import Signup  from './Components/auth/Signup';
-import Profile from './Components/user/Profile';
-import CreateRepo from './Components/repo/CreateRepo';
-import Layout from './Components/Layout';
+import Dashboard from './components/dashboard/Dashboard';
+import Login from './components/auth/Login';
+import Signup  from './components/auth/Signup';
+import Profile from './components/user/Profile';
+import CreateRepo from './components/repo/CreateRepo';
+import Layout from './components/Layout';
 
 
 //Auth context 
