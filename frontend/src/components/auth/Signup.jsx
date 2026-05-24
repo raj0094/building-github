@@ -20,7 +20,7 @@ const Signup = () => {
 
     try {
       setLoading(true);
-      const res = await axios.post("http://3.25.140.195:3000/signup", {
+      const res = await axios.post("https://building-github.onrender.com/signup", {
         email: email,
         password: password,
         username: username,

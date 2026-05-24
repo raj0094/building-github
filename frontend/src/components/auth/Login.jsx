@@ -26,7 +26,7 @@ const Login = () => {
 
     try {
       setLoading(true);
-      const res = await axios.post("http://3.25.140.195:3000/login", {
+      const res = await axios.post("https://building-github.onrender.com/login", {
         email: email,
         password: password,
       });

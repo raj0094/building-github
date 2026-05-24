@@ -47,7 +47,7 @@ const CreateRepo = () => {
         return;
       }
 
-      const response = await axios.post("http://3.25.140.195:3000/repo/create", {
+      const response = await axios.post("https://building-github.onrender.com/repo/create", {
         owner: userId,
         name: repoName,
         description: description,

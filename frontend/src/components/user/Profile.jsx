@@ -38,13 +38,13 @@ const Profile = () => {
 
       if (userId) {
         try {
-          const userResponse = await axios.get(`http://3.25.140.195:3000/userProfile/${userId}`);
+          const userResponse = await axios.get(`https://building-github.onrender.com/userProfile/${userId}`);
           const userData = userResponse?.data?.username ? userResponse.data : (userResponse?.data?.user || userResponse?.data?.value || userResponse?.data || {});
           console.debug("Profile: userResponse", userResponse.data);
           setUserDetails(userData);
 
           // Fetch user repositories
-          const repoResponse = await axios.get(`http://3.25.140.195:3000/repo/user/${userId}`);
+          const repoResponse = await axios.get(`https://building-github.onrender.com/repo/user/${userId}`);
           console.debug("Profile: repoResponse", repoResponse.data);
           const reposPayload = repoResponse?.data?.repositories ?? repoResponse?.data ?? [];
           const repos = Array.isArray(reposPayload) ? reposPayload : (Array.isArray(reposPayload.repositories) ? reposPayload.repositories : []);
@@ -64,7 +64,7 @@ const Profile = () => {
   const handleDeleteRepo = async (repoId) => {
     if (!confirm('Delete this repository?')) return;
     try {
-      await axios.delete(`http://3.25.140.195:3000/repo/delete/${repoId}`);
+      await axios.delete(`https://building-github.onrender.com/repo/delete/${repoId}`);
       setUserRepos((prev) => prev.filter(r => String(r._id) !== String(repoId)));
     } catch (err) {
       console.error('Error deleting repo', err);
@@ -76,7 +76,7 @@ const Profile = () => {
     const userId = getCurrentUserId();
     if (!userId) return;
     try {
-      const resp = await axios.post(`http://3.25.140.195:3000/repo/${repoId}/star`, { userId });
+      const resp = await axios.post(`https://building-github.onrender.com/repo/${repoId}/star`, { userId });
       // update local userDetails.starRepos
       const newStars = resp.data.starRepos || [];
       setUserDetails((u) => ({ ...u, starRepos: newStars }));
